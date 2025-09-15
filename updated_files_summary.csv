@@ -1,0 +1,6 @@
+File,Purpose,Key_Features
+train_with_medical_eval.py,Main training script with MedQA evaluation,"MedQA benchmark, F1/Precision/Recall metrics, LoRA training"
+preprocess_medical_with_eval.py,Dataset preprocessing with benchmark integration,"Downloads MedQA data, creates evaluation metadata"
+evaluate_medical_model_fixed.py,Standalone comprehensive evaluation tool,"Command-line evaluation, HTML reports, standard metrics"
+requirements_updated.txt,Updated dependencies for medical evaluation,"Medical AI packages, visualization tools, evaluation libraries"
+USAGE_GUIDE_WITH_EVALUATION.md,Complete usage guide with evaluation instructions,"Performance targets, result interpretation, academic guidelines"
